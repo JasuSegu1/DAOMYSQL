@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pasteleria>
+
+    <pastel id="1" disponible="true">
+
+        <nombre>Pastel de Chocolate</nombre>
+        <categoria>Cumpleaños</categoria>
+        <sabor>Chocolate</sabor>
+        <relleno>Nutella</relleno>
+        <cobertura>Ganache</cobertura>
+        <tamano>Grande</tamano>
+        <porciones>20</porciones>
+        <precio>450</precio>
+        <descuento>10%</descuento>
+        <stock>5</stock>
+
+        
+        <ingredientes>
+            <ingrediente>Harina</ingrediente>
+            <ingrediente>Chocolate</ingrediente>
+            <ingrediente>Huevos</ingrediente>
+            <ingrediente>Leche</ingrediente>
+        </ingredientes>
+
+        <cliente>
+            <nombre_cliente>María López</nombre_cliente>
+            <telefono>5512345678</telefono>
+        </cliente>
+
+
+    <pastel id="2" disponible="true">
+
+        <nombre>Pastel de Fresa</nombre>
+        <categoria>Boda</categoria>
+        <sabor>Fresa</sabor>
+        <relleno>Crema de Fresa</relleno>
+        <cobertura>Betún de Vainilla</cobertura>
+        <tamano>Mediano</tamano>
+        <porciones>15</porciones>
+        <precio>380</precio>
+        <descuento>5%</descuento>
+        <stock>3</stock>
+
+       
+
+        <ingredientes>
+            <ingrediente>Harina</ingrediente>
+            <ingrediente>Fresas</ingrediente>
+            <ingrediente>Huevos</ingrediente>
+            <ingrediente>Azúcar</ingrediente>
+        </ingredientes>
+
+        <cliente>
+            <nombre_cliente>Ana Torres</nombre_cliente>
+            <telefono>5587654321</telefono>
+        </cliente>
+
+    
+
+
+    <pastel id="3" disponible="false">
+
+        <nombre>Pastel Tres Leches</nombre>
+        <categoria>Aniversario</categoria>
+        <sabor>Vainilla</sabor>
+        <relleno>Crema Chantilly</relleno>
+        <cobertura>Leche Condensada</cobertura>
+        <tamano>Grande</tamano>
+        <porciones>25</porciones>
+        <precio>520</precio>
+        <descuento>15%</descuento>
+        <stock>0</stock>
+
+       
+
+        <ingredientes>
+            <ingrediente>Harina</ingrediente>
+            <ingrediente>Leche Evaporada</ingrediente>
+            <ingrediente>Huevos</ingrediente>
+            <ingrediente>Vainilla</ingrediente>
+        </ingredientes>
+
+        <cliente>
+            <nombre_cliente>Carlos Méndez</nombre_cliente>
+            <telefono>5545678910</telefono>
+        </cliente>
+
+
+
+    </pastel>
+
+</pasteleria>
